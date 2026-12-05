@@ -1,4 +1,4 @@
-namespace PuntoVenta.Models
+namespace PuntoVenta.MVC.Models
 {
     public class ErrorViewModel
     {

@@ -1,0 +1,40 @@
+
+services:
+  puntoventa-dev:
+    image: mcr.microsoft.com/dotnet/sdk:10.0
+    container_name: puntoventa-dev
+
+    working_dir: /app
+
+    ports:
+      - "8080:8080"
+
+    environment:
+      ASPNETCORE_ENVIRONMENT: Development
+      ASPNETCORE_HTTP_PORTS: 8080
+      DOTNET_USE_POLLING_FILE_WATCHER: "true"
+
+    volumes:
+      - ./src:/app/src
+      - nuget-cache:/root/.nuget/packages
+
+    command:
+      - dotnet
+      - watch
+      - run
+      - --project
+      - /app/src/PuntoVenta.MVC/PuntoVenta.MVC.csproj
+      - --urls
+      - http://0.0.0.0:8080
+
+    init: true
+
+    networks:
+      - puntoventa-dev-network
+
+networks:
+  puntoventa-dev-network:
+    driver: bridge
+
+volumes:
+  nuget-cache:

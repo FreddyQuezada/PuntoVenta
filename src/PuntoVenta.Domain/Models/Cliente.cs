@@ -5,7 +5,7 @@ using System.Text;
 
 namespace PuntoVenta.Domain.Models
 {
-    internal class Cliente
+    public class Cliente
     {
         public int Id { get; set; }
         public string Nombre { get; set; } = null!;

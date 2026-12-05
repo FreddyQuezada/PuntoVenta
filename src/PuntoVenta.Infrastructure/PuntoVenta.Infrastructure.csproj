@@ -20,7 +20,7 @@
   </ItemGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\PuntoVenta.Domain\PuntoVenta.Domain.csproj" />
+    <ProjectReference Include="..\PuntoVenta.Application\PuntoVenta.Application.csproj" />
   </ItemGroup>
 
 </Project>

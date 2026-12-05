@@ -1,0 +1,32 @@
+
+services:
+  puntoventa:
+    image: puntoventa:1.0
+    container_name: puntoventa-app
+
+    restart: unless-stopped
+
+    ports:
+      - "8080:8080"
+
+    environment:
+      ASPNETCORE_ENVIRONMENT: Production
+      ASPNETCORE_HTTP_PORTS: 8080
+
+    networks:
+      - puntoventa-network
+
+    init: true
+
+    security_opt:
+      - no-new-privileges:true
+
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
+
+networks:
+  puntoventa-network:
+    driver: bridge

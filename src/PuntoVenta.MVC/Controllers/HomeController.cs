@@ -1,8 +1,8 @@
 using Microsoft.AspNetCore.Mvc;
-using PuntoVenta.Models;
+using PuntoVenta.MVC.Models;
 using System.Diagnostics;
 
-namespace PuntoVenta.Controllers
+namespace PuntoVenta.MVC.Controllers
 {
     public class HomeController : Controller
     {

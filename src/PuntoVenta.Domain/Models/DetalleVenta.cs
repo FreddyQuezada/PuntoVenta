@@ -4,7 +4,7 @@ using System.Text;
 
 namespace PuntoVenta.Domain.Models
 {
-    internal class DetalleVenta
+    public class DetalleVenta
     {
         public int Id { get; set; }
         public int VentaId { get; set; }

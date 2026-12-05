@@ -4,7 +4,7 @@ using System.Text;
 
 namespace PuntoVenta.Domain.Models
 {
-    internal class Venta
+    public class Venta
     {
         public int Id { get; set; }
         public DateTime Fecha { get; set; }

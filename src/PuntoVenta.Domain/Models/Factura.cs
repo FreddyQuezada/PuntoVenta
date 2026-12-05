@@ -4,7 +4,7 @@ using System.Text;
 
 namespace PuntoVenta.Domain.Models
 {
-    internal class Factura
+    public class Factura
     {
         public int Id { get; set; }
         public string Numero { get; set; } = null!;
