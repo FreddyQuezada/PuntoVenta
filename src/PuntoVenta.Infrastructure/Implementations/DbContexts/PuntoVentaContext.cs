@@ -16,5 +16,13 @@ namespace PuntoVenta.Infrastructure.Implementations.DbContexts
         public virtual DbSet<Factura> Factura { get; set; }
         public virtual DbSet<Producto> Productos { get; set; }
         public virtual DbSet<Venta> Ventas { get; set; }
+
+        protected override void OnModelCreating(ModelBuilder modelBuilder)
+        {
+            base.OnModelCreating(modelBuilder);
+
+            modelBuilder.ApplyConfigurationsFromAssembly(
+                typeof(PuntoVentaContext).Assembly);
+        }
     }
 }
