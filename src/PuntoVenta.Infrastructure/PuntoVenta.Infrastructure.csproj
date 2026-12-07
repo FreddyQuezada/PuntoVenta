@@ -21,7 +21,6 @@
 
   <ItemGroup>
     <ProjectReference Include="..\PuntoVenta.Application\PuntoVenta.Application.csproj" />
-    <ProjectReference Include="..\PuntoVenta.Domain\PuntoVenta.Domain.csproj" />
   </ItemGroup>
 
 </Project>
