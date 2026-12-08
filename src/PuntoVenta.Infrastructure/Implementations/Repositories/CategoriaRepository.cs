@@ -10,6 +10,10 @@ namespace PuntoVenta.Infrastructure.Implementations.Repositories
 {
     public class CategoriaRepository : ICategoriaRepository
     {
+        public CategoriaRepository(PuntoVentaContext context)
+        {
+            _context = context;
+        }
         private readonly PuntoVentaContext _context;
 
         public async Task<IEnumerable<Categoria>> ObtenerTodasAsync()

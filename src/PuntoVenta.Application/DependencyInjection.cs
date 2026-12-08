@@ -13,7 +13,10 @@ namespace PuntoVenta.Application
             this IServiceCollection services)
         {
             services.AddScoped<IVentaService, VentaService>();
-
+            services.AddScoped<ICategoriaService, CategoriaService>();
+            services.AddScoped<IClienteService, ClienteService>();
+            services.AddScoped<IProductoService, ProductoService>();
+            
             return services;
         }
     }

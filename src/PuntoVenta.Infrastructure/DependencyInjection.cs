@@ -18,7 +18,7 @@ namespace PuntoVenta.Infrastructure
         {
             services.AddDbContext<PuntoVentaContext>(options =>
                 options.UseSqlServer(
-                    configuration.GetConnectionString("DefaultConnection")));
+                    configuration.GetConnectionString("SqlServer")));
 
             services.AddScoped<ICategoriaRepository, CategoriaRepository>();
             services.AddScoped<IClienteRepository, ClienteRepository>();
